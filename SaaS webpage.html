@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SaaS Homepage</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f8fafc;
+            color: #1e293b;
+        }
+
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #0f172a;
+            color: white;
+        }
+
+        header a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        header a:hover {
+            text-decoration: underline;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .btn {
+            padding: 10px 18px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+        }
+
+        
+        .hero {
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            color: #475569;
+        }
+
+        
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 60px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            width: 260px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        
+        .pricing {
+            padding: 60px;
+            text-align: center;
+        }
+
+        .pricing h2 {
+            margin-bottom: 30px;
+        }
+
+        .pricing-cards {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .price-card {
+            background: white;
+            padding: 30px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .price {
+            font-size: 32px;
+            color: #2563eb;
+            margin: 15px 0;
+        }
+
+        
+        .testimonials {
+            background-color: #e5e7eb;
+            padding: 60px;
+            text-align: center;
+        }
+
+        .testimonial {
+            max-width: 600px;
+            margin: auto;
+            font-style: italic;
+        }
+
+        
+        .cta {
+            background-color: #2563eb;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+       
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0f172a;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    
+    <header>
+        <div class="logo">MySaaS</div>
+        <nav>
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Contact</a>
+            <button class="btn">Get Started</button>
+        </nav>
+    </header>
+
+    
+    <section class="hero">
+        <h1>Grow Your Business with Our SaaS</h1>
+        <p>Powerful tools to manage, scale and succeed.</p>
+        <button class="btn">Start Free Trial</button>
+    </section>
+
+    
+    <section class="features">
+        <div class="card">
+            <h3>Fast</h3>
+            <p>Optimized for speed and performance.</p>
+        </div>
+        <div class="card">
+            <h3>Secure</h3>
+            <p>Your data is protected 24/7.</p>
+        </div>
+        <div class="card">
+            <h3>Scalable</h3>
+            <p>Built to grow with your business.</p>
+        </div>
+    </section>
+
+  
+    <section class="pricing">
+        <h2>Simple Pricing</h2>
+        <div class="pricing-cards">
+            <div class="price-card">
+                <h3>Basic</h3>
+                <p class="price">₹499/mo</p>
+                <p>Essential features</p>
+                <button class="btn">Choose Plan</button>
+            </div>
+            <div class="price-card">
+                <h3>Pro</h3>
+                <p class="price">₹999/mo</p>
+                <p>Advanced tools</p>
+                <button class="btn">Choose Plan</button>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="testimonials">
+        <h2>What Our Users Say</h2>
+        <p class="testimonial">
+            “This SaaS platform completely changed the way we work.
+            Easy to use and very powerful!”
+        </p>
+        <p>— Happy Customer</p>
+    </section>
+
+    
+    <section class="cta">
+        <h2>Ready to Get Started?</h2>
+        <p>Join thousands of users growing with MySaaS.</p>
+        <button class="btn">Create Free Account</button>
+    </section>
+
+    
+    <footer>
+        <p>© 2026 MySaaS. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
